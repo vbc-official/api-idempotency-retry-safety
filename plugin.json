@@ -1,0 +1,17 @@
+{
+  "name": "api-idempotency-retry-safety",
+  "displayName": "Idempotency Keys and Safe Retry Semantics for Payments and Writes (Idempotency Keys và Cơ chế Retry An toàn cho Thanh toán và Ghi Dữ liệu)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/api-idempotency-retry-safety",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Idempotency Keys and Safe Retry Semantics for Payments and Writes | Idempotency Keys và Cơ chế Retry An toàn cho Thanh toán và Ghi Dữ liệu - Triển khai lưu trữ idempotency key nguyên",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply api-idempotency-retry-safety (Idempotency Keys và Cơ chế Retry An toàn cho Thanh toán và Ghi Dữ liệu) to my current task",
+    "Validate inputs and checklist for api-idempotency-retry-safety"
+  ]
+}
